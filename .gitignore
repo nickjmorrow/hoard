@@ -1,0 +1,20 @@
+.superpowers/
+node_modules
+dist/
+.env
+.vitest/
+.DS_Store
+migration-report.md
+test-results/
+playwright-report/
+
+# Icon design drafts and reference images: kept on disk, not published
+icons/**/ref-*.png
+icons/gallery/
+icons/icon-work/
+icons/preview/
+CLAUDE.local.md
+
+# Planning and history docs: kept on disk, not published
+docs/intent/
+docs/superpowers/
